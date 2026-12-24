@@ -5,7 +5,8 @@
 <p align="center">
   <a href="https://koushikpilli.vercel.app/"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>&nbsp;
   <a href="https://www.linkedin.com/in/pilli-venkat-koushik-reddy/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
-  <a href="mailto:pillikoushik2017@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email pillikoushik2017@gmail.com"></a>
+  <a href="mailto:pillikoushik2017@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email pillikoushik2017@gmail.com"></a>&nbsp;
+  <a href="https://discordapp.com/users/1472443456768049254"><img src="assets/btn-discord.svg" height="40" alt="Discord"></a>
 </p>
 
 ## Security work
@@ -20,6 +21,25 @@
 <p align="center">
   <a href="https://github.com/Koushk7104/NetSentinel-v1.0---Encrypted-Network-Traffic-Anomaly-Detector"><img src="assets/netsentinel-pipeline.svg" width="100%" alt="How NetSentinel works: capture encrypted traffic, run Isolation Forest, JA3 fingerprint and baseline checks, then write a forensic report with SHA-256 evidence hashes."></a>
 </p>
+
+## Command-line defence tools
+
+<p align="center">
+  <img src="assets/tools-terminal.svg" width="100%" alt="Terminal: authwatch reports an SSH brute-force attack, a root sign-in after five failures and a password spray. leakhound finds an environment file and an exposed AWS key.">
+</p>
+
+Eight small Python tools with no dependencies, tested on Windows and Linux.
+
+| Tool | What it does |
+| :--- | :--- |
+| [**authwatch**](https://github.com/Koushk7104/authwatch) | Spots password-guessing attacks in SSH logs, live |
+| [**leakhound**](https://github.com/Koushk7104/leakhound) | Finds leaked keys in code and git history, and blocks commits that contain them |
+| [**beaconhunt**](https://github.com/Koushk7104/beaconhunt) | Finds malware that calls its server on a steady timer |
+| [**phishlens**](https://github.com/Koushk7104/phishlens) | Scores a saved email for signs of phishing, offline |
+| [**portguard**](https://github.com/Koushk7104/portguard) | Alerts when a program starts listening on a new port |
+| [**filesentry**](https://github.com/Koushk7104/filesentry) | Reports files that were added, changed or removed in a folder |
+| [**iocsweep**](https://github.com/Koushk7104/iocsweep) | Searches logs and files for known-bad addresses, domains and hashes |
+| [**webposture**](https://github.com/Koushk7104/webposture) | Grades a website's security headers, certificate and cookies |
 
 ## Live on the web
 
