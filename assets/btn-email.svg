@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="48" viewBox="0 0 122 48" role="img" aria-label="Email">
+<title>Email</title>
+<style>
+.pulse{animation:pulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+.flow{stroke-dasharray:5 9;animation:flow 1.1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-14}}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="120" height="46" rx="10" fill="#111a28" stroke="#1e2c3d" stroke-width="1.5"/><rect x="15" y="15" width="25" height="19" rx="3" fill="none" stroke="#2fe6b0" stroke-width="2.2"/><path d="M16 17l11.500 9L39 17" fill="none" stroke="#2fe6b0" stroke-width="2.2"/><text x="50" y="31" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Noto Sans',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#eaf2f6" text-anchor="start">Email</text>
+</svg>

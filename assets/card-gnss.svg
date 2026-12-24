@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="282" viewBox="0 0 600 282" role="img" aria-label="GNSS Defence: scores simulated satellite-navigation signals for spoofing. Python, TensorFlow.">
+<title>GNSS Defence: scores simulated satellite-navigation signals for spoofing. Python, TensorFlow.</title>
+<style>
+.pulse{animation:pulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+.flow{stroke-dasharray:5 9;animation:flow 1.1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-14}}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+
+<rect x=".5" y=".5" width="599" height="269" rx="16" fill="#0b111c" stroke="#1e2c3d"/>
+<g fill="none"><path d="M60 118A240 96 0 0 1 540 118M140 118A160 64 0 0 1 460 118" stroke="#1e2c3d" stroke-width="2"/><path d="M118 55L300,118" stroke="#2fe6b0" stroke-width="2" class="flow"/><g transform="translate(118 55)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#2fe6b0"/><path d="M-26 -5h14v10h-14zM12 -5h14v10h-14z" stroke="#2fe6b0" stroke-width="2" fill="#0b111c"/></g><path d="M300 24L300,118" stroke="#2fe6b0" stroke-width="2" class="flow"/><g transform="translate(300 24)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#2fe6b0"/><path d="M-26 -5h14v10h-14zM12 -5h14v10h-14z" stroke="#2fe6b0" stroke-width="2" fill="#0b111c"/></g><path d="M482 55L300,118" stroke="#ff5d6c" stroke-width="2" class="flow"/><g transform="translate(482 55)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#ff5d6c"/><path d="M-26 -5h14v10h-14zM12 -5h14v10h-14z" stroke="#ff5d6c" stroke-width="2" fill="#0b111c"/></g><text x="520" y="40" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="400" fill="#ff5d6c" text-anchor="start">spoofed</text><circle cx="300" cy="114" r="6" fill="#eaf2f6"/></g>
+<text x="30" y="146" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Noto Sans',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#eaf2f6" text-anchor="start">GNSS Defence</text>
+<text x="30" y="178" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Noto Sans',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#a3b4c4" text-anchor="start">Scores satellite-navigation signals for spoofing.</text><text x="30" y="204" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Noto Sans',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#a3b4c4" text-anchor="start">Fully simulated, nothing is transmitted.</text>
+<text x="30" y="243" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="400" fill="#2fe6b0" text-anchor="start">Python, TensorFlow</text>
+</svg>
