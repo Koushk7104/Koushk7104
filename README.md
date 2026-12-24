@@ -2,6 +2,8 @@
 
 **I build network security tools and ship web apps.**
 
+[LinkedIn](https://www.linkedin.com/in/pilli-venkat-koushik-reddy/) · [pillikoushik2017@gmail.com](mailto:pillikoushik2017@gmail.com)
+
 ## Security projects
 
 | Project | What it does | Built with |
