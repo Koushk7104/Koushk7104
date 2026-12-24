@@ -18,8 +18,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Save the card if it changed
         run: |
-          git diff --quiet -- assets/activity.svg && exit 0
+          git diff --quiet -- assets/activity.svg assets/activity-narrow.svg && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh activity card" -- assets/activity.svg
+          git commit -m "Refresh activity card" -- assets/activity.svg assets/activity-narrow.svg
           git push

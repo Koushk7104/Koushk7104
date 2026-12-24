@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Pilli Koushik Reddy. I find threats hiding in encrypted traffic. Threat detection, PCAP forensics, CTF challenges and web apps.">
+  <picture>
+    <source media="(max-width: 767px)" srcset="assets/banner-narrow.svg">
+    <img src="assets/banner.svg" width="100%" alt="Pilli Koushik Reddy, junior SOC analyst and founder of DonDeal Studios. I find threats hiding in encrypted traffic. 16 security projects, ninth in CodeVinci CTF 2026, top 1.6 percent in BITS Pilani CTF, second at Avanya Hackathon.">
+  </picture>
 </p>
 
 <p align="center">
@@ -20,46 +23,43 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Koushk7104/NetSentinel-v1.0---Encrypted-Network-Traffic-Anomaly-Detector"><img src="assets/netsentinel-pipeline.svg" width="100%" alt="How NetSentinel works: capture encrypted traffic, run Isolation Forest, JA3 fingerprint and baseline checks, then write a forensic report with SHA-256 evidence hashes."></a>
+  <a href="https://github.com/Koushk7104/NetSentinel-v1.0---Encrypted-Network-Traffic-Anomaly-Detector"><picture><source media="(max-width: 767px)" srcset="assets/netsentinel-pipeline-narrow.svg"><img src="assets/netsentinel-pipeline.svg" width="100%" alt="How NetSentinel works: capture encrypted traffic, run Isolation Forest, JA3 fingerprint and baseline checks, then write a forensic report with SHA-256 evidence hashes."></picture></a>
 </p>
 
 ## Command-line defence tools
 
-<p align="center">
-  <img src="assets/tools-terminal.svg" width="100%" alt="Terminal: authwatch reports an SSH brute-force attack, a root sign-in after five failures and a password spray. leakhound finds an environment file and an exposed AWS key.">
-</p>
-
 Eight small Python tools with no dependencies, tested on Windows and Linux.
 
-| Tool | What it does |
-| :--- | :--- |
-| [**authwatch**](https://github.com/Koushk7104/authwatch) | Spots password-guessing attacks in SSH logs, live |
-| [**leakhound**](https://github.com/Koushk7104/leakhound) | Finds leaked keys in code and git history, and blocks commits that contain them |
-| [**beaconhunt**](https://github.com/Koushk7104/beaconhunt) | Finds malware that calls its server on a steady timer |
-| [**phishlens**](https://github.com/Koushk7104/phishlens) | Scores a saved email for signs of phishing, offline |
-| [**portguard**](https://github.com/Koushk7104/portguard) | Alerts when a program starts listening on a new port |
-| [**filesentry**](https://github.com/Koushk7104/filesentry) | Reports files that were added, changed or removed in a folder |
-| [**iocsweep**](https://github.com/Koushk7104/iocsweep) | Searches logs and files for known-bad addresses, domains and hashes |
-| [**webposture**](https://github.com/Koushk7104/webposture) | Grades a website's security headers, certificate and cookies |
+<p align="center">
+  <a href="https://github.com/Koushk7104/authwatch"><img src="assets/tool-authwatch.svg" width="415" alt="authwatch: Spots password-guessing attacks in SSH logs, live. SSH, log analysis."></a>
+  <a href="https://github.com/Koushk7104/leakhound"><img src="assets/tool-leakhound.svg" width="415" alt="leakhound: Finds leaked keys in code and git history, and blocks commits. Secret scanning."></a>
+  <a href="https://github.com/Koushk7104/beaconhunt"><img src="assets/tool-beaconhunt.svg" width="415" alt="beaconhunt: Finds malware that calls its server on a steady timer. Threat hunting."></a>
+  <a href="https://github.com/Koushk7104/phishlens"><img src="assets/tool-phishlens.svg" width="415" alt="phishlens: Scores a saved email for signs of phishing, offline. Email security."></a>
+  <a href="https://github.com/Koushk7104/portguard"><img src="assets/tool-portguard.svg" width="415" alt="portguard: Alerts when a program starts listening on a new port. Monitoring."></a>
+  <a href="https://github.com/Koushk7104/filesentry"><img src="assets/tool-filesentry.svg" width="415" alt="filesentry: Reports files added, changed or removed in a folder. File integrity."></a>
+  <a href="https://github.com/Koushk7104/iocsweep"><img src="assets/tool-iocsweep.svg" width="415" alt="iocsweep: Searches logs for known-bad addresses, domains, hashes. Threat intelligence."></a>
+  <a href="https://github.com/Koushk7104/webposture"><img src="assets/tool-webposture.svg" width="415" alt="webposture: Grades a website's headers, certificate and cookies. Web security."></a>
+</p>
 
 ## More security projects
 
-| Project | What it does |
-| :--- | :--- |
-| [**Phishing awareness toolkit**](https://github.com/Koushk7104/Integrated-cybersecurity) | Checks a link for phishing warning signs, and shows how a fake login page works, on your own computer only |
-| [**AI voice detector**](https://github.com/Koushk7104/audio-Voice-Detector) | Experiment in telling human and AI-generated voices apart |
-| [**Data breach checker**](https://github.com/Koushk7104/Personal-Data-Breach-Checker) | Interface demo of a breach lookup, with sample results |
-| [**Audio trust sentinel**](https://github.com/Koushk7104/audio-trust-sentinel) | Interface demo of a voice authenticity check, with simulated scores |
+<p align="center">
+  <a href="https://github.com/Koushk7104/Integrated-cybersecurity"><img src="assets/more-phishing.svg" width="415" alt="Phishing toolkit: Checks links, and shows how a fake login page works, locally. Awareness, Python."></a>
+  <a href="https://github.com/Koushk7104/audio-Voice-Detector"><img src="assets/more-voice.svg" width="415" alt="AI voice detector: Experiment in telling human and AI-made voices apart. Audio, Python."></a>
+  <a href="https://github.com/Koushk7104/Personal-Data-Breach-Checker"><img src="assets/more-breach.svg" width="415" alt="Data breach checker: Interface demo of a breach lookup, with sample results. Demo, TypeScript."></a>
+  <a href="https://github.com/Koushk7104/audio-trust-sentinel"><img src="assets/more-audio.svg" width="415" alt="Audio trust sentinel: Interface demo of a voice check, with simulated scores. Demo, React."></a>
+</p>
 
 ## Live on the web
 
-| [Blue Nebula](https://bluenebula.vercel.app) | [GrowAthlete](https://growathlete-ten.vercel.app) |
-| :---: | :---: |
-| [![Blue Nebula home page](assets/blue-nebula.png)](https://bluenebula.vercel.app) | [![GrowAthlete home page](assets/growathlete.png)](https://growathlete-ten.vercel.app) |
-| Interactive prototype of a local-first AI workspace, built without dependencies. [Code](https://github.com/Koushk7104/blue-nebula) | Product demo for a verified sports-profile platform for athletes in India. [Code](https://github.com/Koushk7104/GrowAthlete) |
-| [**IPL Auction**](https://ipl-auction-opal.vercel.app) | [**Local Brand Gurus**](https://localbrandgurus.vercel.app) |
-| [![IPL Auction sign-in page](assets/ipl-auction.png)](https://ipl-auction-opal.vercel.app) | [![Local Brand Gurus home page](assets/localbrandgurus.png)](https://localbrandgurus.vercel.app) |
-| Real-time player auction where teams bid against a shared clock. [Code](https://github.com/Koushk7104/IPL-AUCTION) | Animated site for a marketing and production studio. [Code](https://github.com/Koushk7104/Localbrandgurus) |
+<p align="center">
+  <a href="https://bluenebula.vercel.app"><img src="assets/site-blue-nebula.webp" width="415" alt="Blue Nebula: interactive prototype of a local-first AI workspace"></a>
+  <a href="https://growathlete-ten.vercel.app"><img src="assets/site-growathlete.webp" width="415" alt="GrowAthlete: product demo for a verified sports-profile platform"></a>
+  <a href="https://ipl-auction-opal.vercel.app"><img src="assets/site-ipl-auction.webp" width="415" alt="IPL Auction: real-time player auction where teams bid against a shared clock"></a>
+  <a href="https://localbrandgurus.vercel.app"><img src="assets/site-localbrandgurus.webp" width="415" alt="Local Brand Gurus: animated site for a marketing and production studio"></a>
+</p>
+
+<p align="center">Code: <a href="https://github.com/Koushk7104/blue-nebula">Blue Nebula</a> · <a href="https://github.com/Koushk7104/GrowAthlete">GrowAthlete</a> · <a href="https://github.com/Koushk7104/IPL-AUCTION">IPL Auction</a> · <a href="https://github.com/Koushk7104/Localbrandgurus">Local Brand Gurus</a></p>
 
 ## Tech stack
 
@@ -73,5 +73,5 @@ Eight small Python tools with no dependencies, tested on Windows and Linux.
 ## Activity
 
 <p align="center">
-  <img src="assets/activity.svg" width="100%" alt="GitHub contributions over the last 12 months, by week">
+  <picture><source media="(max-width: 767px)" srcset="assets/activity-narrow.svg"><img src="assets/activity.svg" width="100%" alt="GitHub contributions over the last 12 months, by week"></picture>
 </p>

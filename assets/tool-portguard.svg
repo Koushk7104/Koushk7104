@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="212" viewBox="0 0 600 212" role="img" aria-label="portguard: Alerts when a program starts listening on a new port. Monitoring.">
+<title>portguard: Alerts when a program starts listening on a new port. Monitoring.</title>
+<style>
+.pulse{animation:pulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+.flow{stroke-dasharray:5 9;animation:flow 1.1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-14}}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.method{stroke:#93adc9}
+.method .hot{stroke:#ff5d6c;color:#ff5d6c}
+.method .ok{stroke:#2fe6b0}
+.method *{animation:none;transform-box:fill-box;transform-origin:center}
+.method .slot{stroke:#5d7690}
+.method :is(.ping,.beam,.packet,.playhead){opacity:0}
+.method .playhead,.method .packet{transform-box:view-box;transform-origin:0 0}
+.method .link,.method .diverted{stroke-dasharray:1}
+.method :is(.spike,.blip,.meter){transform-origin:bottom}
+.method .meter{fill:#ff5d6c;transform:scaleY(.3)}
+.method *{animation-duration:5s;animation-iteration-count:infinite;animation-fill-mode:backwards}
+.method .window{animation-name:windowSlide}
+.method .spike{animation-name:spike;animation-delay:calc(var(--n)*50ms)}
+.method .ping{animation-name:ping}
+.method .beam{animation-name:beamDown}
+.method .found{animation-name:found;transform-origin:left}
+.method .mask{animation-name:maskIn;animation-delay:calc(var(--n)*60ms)}
+.method .playhead{animation:playhead 4s linear infinite}
+.method .blip{animation:blip 4s calc((var(--x) - 16)/168*4s) infinite backwards}
+.method .claim{animation-name:claim}
+.method .diverted{animation-name:diverted}
+.method .trap{animation-name:trap}
+.method .packet{animation-name:packet}
+.method .checked{animation-name:checked;animation-delay:calc(var(--n)*.24s)}
+.method .newcomer{animation-name:newcomer}
+.method .link{animation-name:link;animation-delay:calc(var(--n)*.38s)}
+.method .altered{animation-name:altered}
+.method .nomatch{animation-name:nomatch;animation-delay:calc(var(--n)*.32s)}
+.method .match{animation-name:match;animation-delay:calc(var(--n)*.32s)}
+.method .meter{animation-name:meter}
+@keyframes windowSlide{
+ 0%{transform:translateX(-90px);opacity:0;stroke:#93adc9;color:#93adc9}8%{opacity:1}
+ 42%{transform:none;stroke:#93adc9;color:#93adc9}47%{transform:scale(1.12);stroke:#ff5d6c;color:#ff5d6c}
+ 53%,93%{transform:none;opacity:1}100%{opacity:0}
+}
+@keyframes spike{0%,38%{transform:scaleY(.38);stroke:#93adc9}45%{transform:scaleY(1.25);stroke:#ff5d6c}52%,94%{transform:none;stroke:#ff5d6c}100%{transform:scaleY(.38);stroke:#93adc9}}
+@keyframes ping{0%,44%{opacity:0;transform:scale(.4)}48%{opacity:1}72%,100%{opacity:0;transform:scale(2.6)}}
+@keyframes beamDown{0%{opacity:0;transform:none}6%{opacity:1}50%{opacity:1;transform:translateY(76px)}56%,100%{opacity:0;transform:translateY(76px)}}
+@keyframes found{0%,21%{transform:scaleX(0);opacity:1}28%{transform:scaleX(1.07)}33%,94%{transform:none;opacity:1}100%{opacity:0}}
+@keyframes maskIn{0%,30%{transform:scale(0)}35%{transform:scale(1.8)}40%,92%{transform:none;opacity:1}98%,100%{opacity:0}}
+@keyframes playhead{0%{transform:none;opacity:0}4%,96%{opacity:.8}100%{transform:translateX(168px);opacity:0}}
+@keyframes blip{0%{transform:scaleY(.1);opacity:1}5%{transform:scaleY(1.35)}11%{transform:none}30%{opacity:1}100%{opacity:.35}}
+@keyframes claim{0%{opacity:0}10%,36%{opacity:1}46%,92%{opacity:.3}100%{opacity:0}}
+@keyframes diverted{0%,42%{stroke-dashoffset:1}60%,94%{stroke-dashoffset:0;opacity:1}100%{opacity:0}}
+@keyframes packet{
+ 0%,8%{opacity:0;transform:translate(76px,50px)}12%{opacity:1;transform:translate(76px,50px)}
+ 30%{transform:translate(110px,33px)}42%{transform:translate(76px,50px)}
+ 60%{opacity:1;transform:translate(128px,76px)}66%,100%{opacity:0;transform:translate(150px,76px)}
+}
+@keyframes trap{0%,58%{fill-opacity:0;stroke:#93adc9}64%{transform:scale(1.18);fill-opacity:.9;stroke:#ff5d6c}72%,94%{transform:none;fill-opacity:.3;stroke:#ff5d6c}100%{fill-opacity:0;stroke:#93adc9}}
+@keyframes checked{0%{fill-opacity:0}4%{fill-opacity:.65;stroke:#2fe6b0}16%{fill-opacity:0;stroke:#2fe6b0}30%,100%{fill-opacity:0;stroke:#93adc9}}
+@keyframes newcomer{0%,42%{transform:scale(0)}49%{transform:scale(1.35)}55%,94%{transform:none;opacity:1}100%{opacity:0}}
+@keyframes link{0%{stroke-dashoffset:1}9%,72%{stroke-dashoffset:0;opacity:1}80%,100%{opacity:0;stroke-dashoffset:0}}
+@keyframes altered{
+ 0%,18%{stroke:#93adc9;transform:none}21%{transform:translateX(-6px)}24%{transform:translateX(6px)}
+ 27%{transform:translateX(-4px)}30%,92%{transform:none;stroke:#ff5d6c}100%{stroke:#93adc9}
+}
+@keyframes nomatch{0%,4%{transform:none}20%{transform:translateX(56px)}24%{transform:translateX(50px)}38%,92%{transform:none;opacity:.3}100%{opacity:1}}
+@keyframes match{0%,4%{transform:translate(-112px,10px);stroke:#93adc9}20%{transform:translate(5px,0);stroke:#ff5d6c}25%,78%{transform:none;opacity:1}86%,100%{opacity:0;transform:none}}
+@keyframes meter{0%,40%{transform:none;fill:#2fe6b0}50%{transform:scaleY(.2);fill:#ff5d6c}56%,94%{transform:scaleY(.3);fill:#ff5d6c}100%{transform:none;fill:#2fe6b0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+
+<rect x=".5" y=".5" width="599" height="199" rx="16" fill="#0b111c" stroke="#1e2c3d"/>
+<rect x="16" y="16" width="236" height="168" rx="10" fill="#070c15"/>
+<svg x="24" y="42" width="220" height="116" viewBox="0 0 200 100"><g class="method" fill="none" stroke-width="2.4"><rect class="checked" style="--n:0" x="20" y="20" width="28" height="24" fill="#2fe6b0" fill-opacity="0"></rect><rect class="checked" style="--n:1" x="64" y="20" width="28" height="24" fill="#2fe6b0" fill-opacity="0"></rect><rect class="checked" style="--n:2" x="108" y="20" width="28" height="24" fill="#2fe6b0" fill-opacity="0"></rect><rect class="checked" style="--n:3" x="152" y="20" width="28" height="24" fill="#2fe6b0" fill-opacity="0"></rect><rect class="checked" style="--n:4" x="20" y="60" width="28" height="24" fill="#2fe6b0" fill-opacity="0"></rect><rect class="checked" style="--n:5" x="64" y="60" width="28" height="24" fill="#2fe6b0" fill-opacity="0"></rect><rect class="checked" style="--n:6" x="152" y="60" width="28" height="24" fill="#2fe6b0" fill-opacity="0"></rect><circle class="hot ping late" cx="122" cy="72" r="18"></circle><rect class="hot newcomer" x="108" y="60" width="28" height="24" fill="currentColor"></rect></g></svg>
+<text x="276" y="60" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Noto Sans',Helvetica,Arial,sans-serif" font-size="29" font-weight="700" fill="#eaf2f6" text-anchor="start">portguard</text>
+<text x="276" y="94" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Noto Sans',Helvetica,Arial,sans-serif" font-size="19.5" font-weight="400" fill="#a3b4c4" text-anchor="start">Alerts when a program starts</text><text x="276" y="120" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Noto Sans',Helvetica,Arial,sans-serif" font-size="19.5" font-weight="400" fill="#a3b4c4" text-anchor="start">listening on a new port</text>
+<text x="276" y="176" font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="400" fill="#2fe6b0" text-anchor="start">Monitoring</text>
+</svg>
