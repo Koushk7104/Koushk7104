@@ -41,6 +41,15 @@ Eight small Python tools with no dependencies, tested on Windows and Linux.
 | [**iocsweep**](https://github.com/Koushk7104/iocsweep) | Searches logs and files for known-bad addresses, domains and hashes |
 | [**webposture**](https://github.com/Koushk7104/webposture) | Grades a website's security headers, certificate and cookies |
 
+## More security projects
+
+| Project | What it does |
+| :--- | :--- |
+| [**Phishing awareness toolkit**](https://github.com/Koushk7104/Integrated-cybersecurity) | Checks a link for phishing warning signs, and shows how a fake login page works, on your own computer only |
+| [**AI voice detector**](https://github.com/Koushk7104/audio-Voice-Detector) | Experiment in telling human and AI-generated voices apart |
+| [**Data breach checker**](https://github.com/Koushk7104/Personal-Data-Breach-Checker) | Interface demo of a breach lookup, with sample results |
+| [**Audio trust sentinel**](https://github.com/Koushk7104/audio-trust-sentinel) | Interface demo of a voice authenticity check, with simulated scores |
+
 ## Live on the web
 
 | [Blue Nebula](https://bluenebula.vercel.app) | [GrowAthlete](https://growathlete-ten.vercel.app) |
