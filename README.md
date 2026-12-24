@@ -60,14 +60,17 @@ Eight small Python tools with no dependencies, tested on Windows and Linux.
 | [![IPL Auction sign-in page](assets/ipl-auction.png)](https://ipl-auction-opal.vercel.app) | [![Local Brand Gurus home page](assets/localbrandgurus.png)](https://localbrandgurus.vercel.app) |
 | Real-time player auction where teams bid against a shared clock. [Code](https://github.com/Koushk7104/IPL-AUCTION) | Animated site for a marketing and production studio. [Code](https://github.com/Koushk7104/Localbrandgurus) |
 
+## Tech stack
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px)" srcset="assets/stack-narrow.svg">
+    <img src="assets/stack.svg" width="100%" alt="Tech stack. Security: Wireshark, Nmap, Burp Suite, OWASP ZAP, Metasploit, Wazuh, Suricata, Ghidra. Languages and systems: Python, JavaScript, TypeScript, MySQL, Kali Linux, Ubuntu, Debian, GitHub Actions. Web: React, Node.js, Express, MongoDB, FastAPI, Flask, Socket.IO, Tailwind CSS. Data and machine learning: TensorFlow, scikit-learn, OpenCV, pandas, NumPy, Plotly, Streamlit, Firebase">
+  </picture>
+</p>
+
 ## Activity
 
 <p align="center">
   <img src="assets/activity.svg" width="100%" alt="GitHub contributions over the last 12 months, by week">
 </p>
-
-## Toolkit
-
-**Security:** Scapy, JA3 fingerprinting, PCAP analysis, anomaly detection<br>
-**Web:** React, Node.js, Express, Socket.IO, FastAPI, Tailwind CSS<br>
-**Data and ML:** Python, scikit-learn, TensorFlow, OpenCV, MongoDB
